@@ -124,5 +124,4 @@ Videos successfully merged into: C:\path\to\your\ASF_videos\merged_video.asf
 
 ---
 
-This README is **ready to use on GitHub**, but can be further enhanced with badges, GIFs, or example folder structures for a polished presentation.
 

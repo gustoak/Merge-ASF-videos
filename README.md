@@ -19,7 +19,7 @@ Verify installation in PowerShell:
 
 ```powershell
 python --version
-```
+
 
 FFmpeg
 

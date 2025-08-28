@@ -19,3 +19,13 @@ Verify installation in PowerShell:
 
 ```powershell
 python --version
+```
+
+FFmpeg
+
+Download the full build for Windows: FFmpeg Downloads
+
+Extract it to C:\ffmpeg (or any folder you prefer) and add C:\ffmpeg\bin to your system PATH.
+
+Test in PowerShell:
+

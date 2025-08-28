@@ -29,3 +29,5 @@ Extract it to C:\ffmpeg (or any folder you prefer) and add C:\ffmpeg\bin to your
 
 Test in PowerShell:
 
+```powershell
+ffmpeg -version

@@ -1,2 +1,21 @@
-# Merge-ASF-videos
-Python script to merge ASF files
+# 📄 ASF Video Merger
+
+A Python script to **merge all `.ASF` video files** from a directory into a single video file using **FFmpeg**. Fast, efficient, and compatible with videos using the same codec.
+
+---
+
+## 📝 Description
+
+This project provides a Python script to merge all `.ASF` video files from a directory into a single video file. The process uses **FFmpeg**, ensuring speed and compatibility with videos using the same codec.
+
+---
+
+## ⚙️ Prerequisites
+
+### Python 3
+Download and install: [Python Downloads](https://www.python.org/downloads/)
+
+Verify installation in PowerShell:
+
+```powershell
+python --version
